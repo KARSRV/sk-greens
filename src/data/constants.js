@@ -1,0 +1,115 @@
+export const PRODUCTS = [
+  {
+    id: 1,
+    name: "Organic Strawberries",
+    price: 149,
+    category: "Fruits",
+    img: "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&q=80",
+    badge: "Organic",
+  },
+  {
+    id: 2,
+    name: "Fresh Broccoli",
+    price: 59,
+    category: "Vegetables",
+    img: "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=400&q=80",
+    badge: "Local",
+  },
+  {
+    id: 3,
+    name: "Whole Milk 1L",
+    price: 89,
+    category: "Dairy",
+    img: "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&q=80",
+    badge: null,
+  },
+  {
+    id: 4,
+    name: "Alphonso Mangoes",
+    price: 199,
+    category: "Fruits",
+    img: "https://images.unsplash.com/photo-1553279768-865429fa0078?w=400&q=80",
+    badge: "Seasonal",
+  },
+  {
+    id: 5,
+    name: "Baby Spinach 200g",
+    price: 49,
+    category: "Vegetables",
+    img: "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&q=80",
+    badge: "Organic",
+  },
+  {
+    id: 6,
+    name: "Greek Yogurt 400g",
+    price: 129,
+    category: "Dairy",
+    img: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80",
+    badge: null,
+  },
+  {
+    id: 7,
+    name: "Sourdough Bread",
+    price: 119,
+    category: "Bakery",
+    img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80",
+    badge: "Fresh",
+  },
+  {
+    id: 8,
+    name: "Red Bell Peppers",
+    price: 79,
+    category: "Vegetables",
+    img: "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400&q=80",
+    badge: null,
+  },
+  {
+    id: 9,
+    name: "Free Range Eggs 12pk",
+    price: 179,
+    category: "Dairy",
+    img: "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?w=400&q=80",
+    badge: "Free Range",
+  },
+  {
+    id: 10,
+    name: "Avocados (3 pack)",
+    price: 159,
+    category: "Fruits",
+    img: "https://images.unsplash.com/photo-1601039641847-7857b994d704?w=400&q=80",
+    badge: "Premium",
+  },
+  {
+    id: 11,
+    name: "Cherry Tomatoes 500g",
+    price: 69,
+    category: "Vegetables",
+    img: "https://images.unsplash.com/photo-1546094096-0df4bcabd337?w=400&q=80",
+    badge: "Local",
+  },
+  {
+    id: 12,
+    name: "Artisan Croissants 4pk",
+    price: 139,
+    category: "Bakery",
+    img: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80",
+    badge: "Fresh",
+  },
+];
+
+export const CATEGORIES = ["All", "Fruits", "Vegetables", "Dairy", "Bakery"];
+
+export const HERO_IMAGES = [
+  "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=90",
+  "https://images.unsplash.com/photo-1610348725531-843dff563e2c?w=1600&q=90",
+  "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=1600&q=90",
+];
+
+export const CAT_ICONS = {
+  Fruits: "🍎",
+  Vegetables: "🥦",
+  Dairy: "🥛",
+  Bakery: "🍞",
+  Meat: "🥩",
+  Snacks: "🍿",
+};
